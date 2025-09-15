@@ -34,6 +34,7 @@ INSTALLED_APPS = [
     'accounts',
     'store',
     'category',
+    'carts',
     'django.contrib.admin',
     'django.contrib.auth',
     'django.contrib.contenttypes',
